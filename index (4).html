@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wilmar Propiedades · Arriendo y venta en Alto Hospicio e Iquique</title>
+<meta name="description" content="Corredora de propiedades en Alto Hospicio e Iquique. Arriendo, venta, tasaciones y administración. Da el primer paso, nosotros te guiamos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e2a2b; --ink-2:#1d4446; --sand:#f4ede2; --sand-2:#e9dfcf;
+  --clay:#d4693b; --clay-d:#b8552a; --sea:#2f7f86; --muted:#5d6b6b;
+  --line:rgba(14,42,43,.12); --white:#fff;
+  --r:18px; --shadow:0 18px 40px -18px rgba(14,42,43,.35);
+  --serif:"Fraunces",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--sand);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.demo-bar{background:var(--ink);color:var(--sand);text-align:center;font-size:.8rem;padding:.45rem 1rem;letter-spacing:.02em}
+.demo-bar b{color:#f1b38f}
+
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(244,237,226,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--ink);display:grid;place-items:center;color:var(--sand);font-family:var(--serif);font-weight:700;font-size:1.25rem}
+.logo-mark span{color:#f1b38f}
+.logo-txt{font-family:var(--serif);font-weight:700;font-size:1.15rem;line-height:1}
+.logo-txt small{display:block;font-family:var(--sans);font-weight:600;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.menu{display:flex;gap:1.6rem;list-style:none;font-weight:600;font-size:.93rem}
+.menu a{text-decoration:none;opacity:.8}
+.menu a:hover{opacity:1;color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:700;font-size:.95rem;border-radius:999px;padding:.8rem 1.35rem;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 10px 24px -10px rgba(212,105,59,.7)}
+.btn-clay:hover{background:var(--clay-d)}
+.btn-ghost{background:transparent;border:1.5px solid currentColor}
+.btn-wa{background:#1fae5a;color:#fff}
+.btn-wa:hover{background:#178f49}
+.ico{width:18px;height:18px;flex:none}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto;border-radius:2px}
+
+/* HERO */
+.hero{position:relative;padding:4.5rem 0 6rem;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% 40%;height:520px;background:radial-gradient(closest-side,rgba(47,127,134,.22),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sea)}
+.eyebrow::before{content:"";width:26px;height:2px;background:currentColor}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,5.2vw,4.3rem);line-height:1.02;letter-spacing:-.02em;margin:1rem 0 1.2rem}
+h1 em{font-style:italic;color:var(--clay)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.6rem}
+.hero-stats b{font-family:var(--serif);font-size:1.8rem;display:block;line-height:1}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative;aspect-ratio:4/4.6}
+.hv-main{position:absolute;inset:0 0 12% 10%;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);background:linear-gradient(150deg,#3f8f95,#0e2a2b)}
+.hv-main img{width:100%;height:100%;object-fit:cover}
+.hv-card{position:absolute;left:0;bottom:0;background:#fff;border-radius:20px;padding:1rem 1.2rem;box-shadow:var(--shadow);display:flex;gap:.9rem;align-items:center;max-width:280px}
+.hv-card .dot{width:44px;height:44px;border-radius:12px;background:var(--sand);display:grid;place-items:center;color:var(--clay)}
+.hv-card b{display:block;font-size:.95rem}
+.hv-card small{color:var(--muted);font-size:.8rem}
+.hv-tag{position:absolute;top:8%;right:-4%;background:var(--clay);color:#fff;border-radius:999px;padding:.55rem 1rem;font-weight:700;font-size:.85rem;box-shadow:var(--shadow);transform:rotate(4deg)}
+
+/* SEARCH */
+.search{position:relative;z-index:5;margin-top:-3rem}
+.search-box{background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:1.1rem;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:.8rem;align-items:end}
+.field label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 .35rem .3rem}
+.field select,.field input,.field textarea{width:100%;font:inherit;font-size:.98rem;color:var(--ink);background:var(--sand);border:1.5px solid transparent;border-radius:14px;padding:.8rem .9rem;outline:none;-webkit-appearance:none;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230e2a2b' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.2rem}
+.field select:focus,.field input:focus,.field textarea:focus{border-color:var(--sea);background-color:#fff}
+.search-box .btn{height:50px}
+
+/* SECTIONS */
+section{padding:5.5rem 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.4rem;flex-wrap:wrap}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.08;letter-spacing:-.015em;margin-top:.6rem}
+.sec-head p{color:var(--muted);max-width:28rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{font:inherit;font-weight:600;font-size:.88rem;padding:.55rem 1.05rem;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--sand);border-color:var(--ink)}
+
+/* CARDS */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card.hide{display:none}
+.ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,var(--sea),var(--ink));}
+.ph::after{content:"Foto de la propiedad";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.55);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;z-index:0}
+.ph img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.05)}
+.badge{position:absolute;z-index:2;top:.9rem;left:.9rem;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.38rem .7rem;border-radius:999px;background:#fff;color:var(--ink)}
+.badge.venta{background:var(--clay);color:#fff}
+.badge.consultar{background:var(--sand-2)}
+.body{padding:1.2rem 1.3rem 1.3rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.loc{font-size:.8rem;font-weight:700;color:var(--sea);letter-spacing:.04em;display:flex;align-items:center;gap:.3rem}
+.card h3{font-family:var(--serif);font-weight:600;font-size:1.25rem;line-height:1.2}
+.price{font-weight:800;font-size:1.3rem}
+.price small{font-weight:600;font-size:.82rem;color:var(--muted)}
+.specs{display:flex;gap:1rem;font-size:.86rem;color:var(--muted);padding-top:.7rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.specs span{display:flex;align-items:center;gap:.35rem}
+.card .btn{margin-top:auto;width:100%;padding:.75rem 1rem;font-size:.9rem}
+.empty{display:none;text-align:center;padding:3rem;color:var(--muted);background:#fff;border-radius:var(--r)}
+
+/* OWNERS */
+.owners{background:var(--ink);color:var(--sand);border-radius:32px;padding:4rem;display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;position:relative;overflow:hidden}
+.owners::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(212,105,59,.35),transparent);top:-160px;right:-120px}
+.owners .eyebrow{color:#f1b38f}
+.owners p.lead{color:rgba(244,237,226,.75)}
+.steps{list-style:none;margin-top:2rem;display:grid;gap:1.1rem}
+.steps li{display:flex;gap:1rem;align-items:flex-start}
+.steps i{font-style:normal;font-family:var(--serif);font-weight:700;width:38px;height:38px;flex:none;border-radius:50%;border:1.5px solid rgba(244,237,226,.35);display:grid;place-items:center;color:#f1b38f}
+.steps b{display:block}
+.steps span{font-size:.9rem;color:rgba(244,237,226,.7)}
+.form{position:relative;background:var(--sand);color:var(--ink);border-radius:24px;padding:1.8rem;display:grid;gap:.9rem}
+.form h3{font-family:var(--serif);font-size:1.4rem}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.form .field select,.form .field input,.form .field textarea{background-color:#fff}
+.form small{color:var(--muted);font-size:.78rem;text-align:center}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.svc{background:#fff;border-radius:var(--r);padding:1.7rem 1.5rem;border:1px solid var(--line);transition:.3s}
+.svc:hover{border-color:var(--clay);transform:translateY(-4px)}
+.svc .si{width:48px;height:48px;border-radius:14px;background:var(--sand);display:grid;place-items:center;color:var(--clay);margin-bottom:1.1rem}
+.svc h3{font-family:var(--serif);font-size:1.2rem;margin-bottom:.4rem}
+.svc p{font-size:.92rem;color:var(--muted)}
+
+/* CONTACT */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.cbox{background:#fff;border-radius:var(--r);padding:2rem;border:1px solid var(--line)}
+.cline{display:flex;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.cline:last-child{border:0}
+.cline .si{width:44px;height:44px;border-radius:12px;background:var(--sand);display:grid;place-items:center;color:var(--sea);flex:none}
+.cline small{display:block;color:var(--muted);font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.cline b{font-size:1rem}
+.map{border-radius:var(--r);overflow:hidden;min-height:340px;background:var(--sand-2)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+/* FOOTER */
+footer{background:var(--ink);color:rgba(244,237,226,.75);padding:3rem 0 2rem;margin-top:2rem;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+footer .logo-txt{color:var(--sand)}
+.social{display:flex;gap:.6rem}
+.social a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(244,237,226,.25);display:grid;place-items:center;color:var(--sand);transition:.2s}
+.social a:hover{background:var(--clay);border-color:var(--clay)}
+.copy{border-top:1px solid rgba(244,237,226,.12);margin-top:2rem;padding-top:1.4rem;font-size:.8rem;text-align:center}
+
+/* FLOAT WA */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1fae5a;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(31,174,90,.7);color:#fff;transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px}
+
+/* REVEAL (solo realce; el contenido se ve sin JS) */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .hero-grid,.owners,.contact{grid-template-columns:1fr}
+  .hero-visual{max-width:460px;width:100%;margin-inline:auto}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .search-box{grid-template-columns:1fr 1fr}
+  .search-box .btn{grid-column:1/-1}
+  .owners{padding:2.5rem 1.6rem}
+}
+@media (max-width:760px){
+  .menu{position:fixed;inset:72px 0 auto 0;flex-direction:column;background:var(--sand);padding:1.4rem 6%;gap:1.1rem;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .3s;z-index:-1}
+  .menu.open{transform:none}
+  .burger{display:block}
+  .nav .btn-clay{display:none}
+  .hero{padding:3rem 0 5rem}
+  .hero-stats{gap:1.4rem}
+  section{padding:4rem 0}
+}
+@media (max-width:560px){
+  .grid,.services{grid-template-columns:1fr}
+  .search-box,.form .row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><b>Propuesta de diseño</b> · Vista previa preparada para Wilmar Propiedades</div>
+
+<header>
+  <nav class="nav wrap">
+    <a href="#inicio" class="logo" aria-label="Wilmar Propiedades, inicio">
+      <div class="logo-mark">W<span>.</span></div>
+      <div class="logo-txt">Wilmar<small>Propiedades</small></div>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#propiedades">Propiedades</a></li>
+      <li><a href="#propietarios">Entréganos tu propiedad</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn btn-clay" href="https://wa.me/56933898988?text=Hola%20Wilmar%20Propiedades%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos</a>
+    <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="rv">
+        <span class="eyebrow">Alto Hospicio · Iquique</span>
+        <h1>Da el primer paso, <em>nosotros te guiamos.</em></h1>
+        <p class="lead">Arriendo, venta y administración de propiedades en la región de Tarapacá. Te acompañamos desde la primera visita hasta la entrega de llaves.</p>
+        <div class="hero-cta">
+          <a href="#propiedades" class="btn btn-clay">Ver propiedades</a>
+          <a href="#propietarios" class="btn btn-ghost">Quiero arrendar o vender la mía</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>Arriendo</b><span>casas, deptos y piezas</span></div>
+          <div><b>Venta</b><span>con asesoría completa</span></div>
+          <div><b>Tasación</b><span>de tu propiedad</span></div>
+        </div>
+      </div>
+      <div class="hero-visual rv">
+        <div class="hv-main"><img src="https://www.wilmarpropiedades.cl/upload/07132026-17_25_38.jpg" alt="Departamento en sector sur de Iquique" onerror="this.remove()"></div>
+        <div class="hv-tag">Nuevas propiedades cada semana</div>
+        <div class="hv-card">
+          <div class="dot"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+          <div><b>Atención personalizada</b><small>Respondemos por WhatsApp</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSCADOR -->
+  <div class="search">
+    <div class="wrap">
+      <form class="search-box rv" id="search" onsubmit="return false">
+        <div class="field">
+          <label for="f-op">Quiero</label>
+          <select id="f-op"><option value="">Arrendar o comprar</option><option value="arriendo">Arrendar</option><option value="venta">Comprar</option></select>
+        </div>
+        <div class="field">
+          <label for="f-com">Comuna</label>
+          <select id="f-com"><option value="">Todas</option><option>Alto Hospicio</option><option>Iquique</option><option>Santiago</option></select>
+        </div>
+        <div class="field">
+          <label for="f-tipo">Tipo</label>
+          <select id="f-tipo"><option value="">Todos</option><option value="casa">Casa</option><option value="depto">Departamento</option><option value="pieza">Habitación</option><option value="comercial">Comercial</option></select>
+        </div>
+        <button class="btn btn-clay" id="f-go" type="button">Buscar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PROPIEDADES -->
+  <section id="propiedades">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">Disponibles ahora</span><h2>Propiedades destacadas</h2></div>
+        <div class="chips" id="chips">
+          <button class="chip on" data-op="">Todas</button>
+          <button class="chip" data-op="arriendo">Arriendo</button>
+          <button class="chip" data-op="venta">Venta</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card rv" data-op="arriendo" data-com="Alto Hospicio" data-tipo="pieza">
+          <div class="ph"><span class="badge">Arriendo</span></div>
+          <div class="body">
+            <div class="loc">● Alto Hospicio · Av. Los Cóndores</div>
+            <h3>Habitaciones amobladas Los Cóndores</h3>
+            <div class="price">$140.000 <small>/ mes · gastos incluidos</small></div>
+            <div class="specs"><span>🛏 Amoblada</span><span>📶 Wi-Fi</span><span>🚗 1 estac.</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Habitaciones amobladas Los Cóndores">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="arriendo" data-com="Iquique" data-tipo="depto">
+          <div class="ph"><span class="badge">Arriendo</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/07132026-17_25_38.jpg" alt="Departamento Sector Sur Iquique" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Iquique · Sector Sur</div>
+            <h3>Departamento Sector Sur</h3>
+            <div class="price">$650.000 <small>/ mes</small></div>
+            <div class="specs"><span>🛏 3 dorm.</span><span>🛁 2 baños</span><span>📐 75 m²</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Departamento Sector Sur Iquique">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="arriendo" data-com="Alto Hospicio" data-tipo="casa">
+          <div class="ph"><span class="badge">Arriendo</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/12012023-18_45_12.jpg" alt="Casa Altos del Sur" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Alto Hospicio · Altos del Sur</div>
+            <h3>Casa Altos del Sur</h3>
+            <div class="price">$640.000 <small>/ mes</small></div>
+            <div class="specs"><span>🛏 3 dorm.</span><span>🛁 3 baños</span><span>📐 120 m²</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Casa Altos del Sur">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="venta" data-com="Iquique" data-tipo="casa">
+          <div class="ph"><span class="badge venta">Venta</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/05052023-19_41_31.jpg" alt="Casa Pedro Prado" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Iquique · Pedro Prado</div>
+            <h3>Casa Pedro Prado</h3>
+            <div class="price">$75.000.000</div>
+            <div class="specs"><span>🛏 4 dorm.</span><span>🛁 1 baño</span><span>📐 93 m²</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Casa Pedro Prado">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="arriendo" data-com="Alto Hospicio" data-tipo="comercial">
+          <div class="ph"><span class="badge">Arriendo</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/10232026-08_58_58.jpg" alt="Edificio Comercial Centro Hospicio" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Alto Hospicio · Centro</div>
+            <h3>Edificio comercial Centro Hospicio</h3>
+            <div class="price">UF 140 <small>/ mes</small></div>
+            <div class="specs"><span>🏢 17 recintos</span><span>🛁 4 baños</span><span>📐 520 m²</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Edificio Comercial Centro Hospicio">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="arriendo" data-com="Alto Hospicio" data-tipo="depto">
+          <div class="ph"><span class="badge">Arriendo</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/12152022-13_18_34.jpg" alt="Departamento Monte Sol III" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Alto Hospicio · Monte Sol</div>
+            <h3>Departamento Monte Sol III</h3>
+            <div class="price">$385.000 <small>/ mes</small></div>
+            <div class="specs"><span>🛏 3 dorm.</span><span>🛁 1 baño</span><span>📐 50 m²</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Departamento Monte Sol III">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="venta" data-com="Santiago" data-tipo="depto">
+          <div class="ph"><span class="badge consultar">Consultar</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/09052023-17_13_59.jpg" alt="Departamento Metro Hospitales" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Santiago · Metro Hospitales</div>
+            <h3>Departamento Metro Hospitales</h3>
+            <div class="price">UF 1.890</div>
+            <div class="specs"><span>🛏 2 dorm.</span><span>🛁 1 baño</span><span>📐 35 m²</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Departamento Metro Hospitales">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="arriendo" data-com="Santiago" data-tipo="pieza">
+          <div class="ph"><span class="badge">Arriendo</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/02072023-20_09_54.jpg" alt="Habitación para estudiantes" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Santiago</div>
+            <h3>Habitación para estudiantes</h3>
+            <div class="price">Desde $350.000 <small>/ mes</small></div>
+            <div class="specs"><span>🛏 Individual</span><span>🛁 1 baño</span><span>🎓 Estudiantes</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Habitación para Estudiantes">Consultar por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="card rv" data-op="arriendo" data-com="Santiago" data-tipo="pieza">
+          <div class="ph"><span class="badge">Arriendo</span><img loading="lazy" src="https://www.wilmarpropiedades.cl/upload/02072023-20_22_03.jpg" alt="Habitación doble compartida" onerror="this.remove()"></div>
+          <div class="body">
+            <div class="loc">● Santiago</div>
+            <h3>Habitación doble compartida</h3>
+            <div class="price">$230.000 <small>/ mes</small></div>
+            <div class="specs"><span>🛏 Doble</span><span>🛁 1 baño</span><span>👥 Compartida</span></div>
+            <a class="btn btn-wa" target="_blank" rel="noopener" data-wa="Habitación Doble Compartida">Consultar por WhatsApp</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">No hay propiedades con esos filtros ahora mismo. <a href="#contacto">Escríbenos</a> y te avisamos cuando llegue una.</p>
+    </div>
+  </section>
+
+  <!-- PROPIETARIOS -->
+  <section id="propietarios" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="owners rv">
+        <div>
+          <span class="eyebrow">Para propietarios</span>
+          <h2>¿Tienes una propiedad? Nosotros la arrendamos o vendemos por ti.</h2>
+          <p class="lead" style="margin-top:1rem">Publicamos, mostramos, filtramos a los interesados y nos encargamos del contrato. Tú solo recibes el pago.</p>
+          <ul class="steps">
+            <li><i>1</i><div><b>Nos cuentas de tu propiedad</b><span>Por el formulario o por WhatsApp.</span></div></li>
+            <li><i>2</i><div><b>La visitamos y la tasamos</b><span>Te decimos a qué precio conviene publicarla.</span></div></li>
+            <li><i>3</i><div><b>Encontramos al cliente ideal</b><span>Fotos, publicación, visitas y contrato.</span></div></li>
+          </ul>
+        </div>
+        <form class="form" id="owner-form" onsubmit="return false">
+          <h3>Entréganos tu propiedad</h3>
+          <div class="row">
+            <div class="field"><label for="o-name">Tu nombre</label><input id="o-name" placeholder="Nombre y apellido"></div>
+            <div class="field"><label for="o-op">Quiero</label><select id="o-op"><option>Arrendarla</option><option>Venderla</option><option>Que la administren</option><option>Solo tasarla</option></select></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="o-tipo">Tipo</label><select id="o-tipo"><option>Casa</option><option>Departamento</option><option>Habitaciones</option><option>Local / comercial</option><option>Terreno</option></select></div>
+            <div class="field"><label for="o-com">Comuna</label><select id="o-com"><option>Alto Hospicio</option><option>Iquique</option><option>Otra</option></select></div>
+          </div>
+          <div class="field"><label for="o-msg">Cuéntanos más (opcional)</label><textarea id="o-msg" rows="3" placeholder="Dormitorios, sector, si está amoblada..."></textarea></div>
+          <button class="btn btn-wa" id="o-send" type="button">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+            Enviar por WhatsApp
+          </button>
+          <small>Te respondemos en horario hábil. Sin compromiso.</small>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="eyebrow">Qué hacemos</span><h2>Servicios inmobiliarios</h2></div>
+        <p>Todo lo que necesitas para arrendar, vender o invertir en Tarapacá, con una sola corredora.</p>
+      </div>
+      <div class="services">
+        <div class="svc rv"><div class="si"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2l-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.8 7.8 5.5 5.5 0 0 1 7.8-7.8zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></div><h3>Arriendo</h3><p>Casas, departamentos y habitaciones. Buscamos al arrendatario y hacemos el contrato.</p></div>
+        <div class="svc rv"><div class="si"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg></div><h3>Venta</h3><p>Publicación, visitas y acompañamiento hasta la firma en notaría.</p></div>
+        <div class="svc rv"><div class="si"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Administración</h3><p>Cobro de arriendos, mantenciones y seguimiento de tu propiedad.</p></div>
+        <div class="svc rv"><div class="si"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Tasaciones</h3><p>Conoce cuánto vale tu propiedad antes de arrendar o vender.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="sec-head rv"><div><span class="eyebrow">Hablemos</span><h2>Contacto</h2></div></div>
+      <div class="contact">
+        <div class="cbox rv">
+          <a class="cline" href="https://wa.me/56933898988?text=Hola%20Wilmar%20Propiedades%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener"><div class="si">💬</div><div><small>WhatsApp / teléfono</small><b>+56 9 3389 8988</b></div></a>
+          <a class="cline" href="mailto:wilmarinversiones@gmail.com"><div class="si">✉️</div><div><small>Correo</small><b>wilmarinversiones@gmail.com</b></div></a>
+          <div class="cline"><div class="si">📍</div><div><small>Oficina</small><b>Latorre 504, of. 302, Edificio Global Center, Iquique</b></div></div>
+          <a class="cline" href="https://www.instagram.com/wilmarpropiedades/" target="_blank" rel="noopener"><div class="si">📷</div><div><small>Instagram</small><b>@wilmarpropiedades</b></div></a>
+        </div>
+        <div class="map rv">
+          <iframe title="Mapa de la oficina" loading="lazy" src="https://maps.google.com/maps?q=Latorre%20504%2C%20Iquique%2C%20Chile&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a href="#inicio" class="logo"><div class="logo-mark">W<span>.</span></div><div class="logo-txt">Wilmar<small style="color:rgba(244,237,226,.6)">Propiedades</small></div></a>
+      <p>Da el primer paso, nosotros te guiamos.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/ventayarriendopropiedadeseniquiquehospicio/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+        <a href="https://www.instagram.com/wilmarpropiedades/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/56933898988" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr">2026</span> Wilmar Propiedades · Alto Hospicio e Iquique, Región de Tarapacá</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/56933898988?text=Hola%20Wilmar%20Propiedades%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+</a>
+
+<script>
+(function(){
+  var PHONE = "56933898988";
+  var BRAND = "Wilmar Propiedades";
+  function safe(fn){ try{ fn(); }catch(e){ if(window.console) console.warn(e); } }
+  function wa(text){ return "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text); }
+
+  // Mensaje de WhatsApp correcto en cada propiedad (con nombre de la empresa y de la propiedad)
+  safe(function(){
+    var links = document.querySelectorAll("[data-wa]");
+    for (var i=0;i<links.length;i++){
+      links[i].href = wa("Hola " + BRAND + ", vi en su página web la propiedad \"" + links[i].getAttribute("data-wa") + "\" y me gustaría más información.");
+    }
+  });
+
+  // Menú móvil
+  safe(function(){
+    var b = document.getElementById("burger"), m = document.getElementById("menu");
+    b.addEventListener("click", function(){ m.classList.toggle("open"); });
+    m.addEventListener("click", function(e){ if(e.target.tagName==="A") m.classList.remove("open"); });
+  });
+
+  // Filtros
+  safe(function(){
+    var cards = document.querySelectorAll("#grid .card");
+    var op = document.getElementById("f-op"), com = document.getElementById("f-com"), tipo = document.getElementById("f-tipo");
+    var chips = document.querySelectorAll("#chips .chip");
+    var empty = document.getElementById("empty");
+    function apply(){
+      var shown = 0;
+      for (var i=0;i<cards.length;i++){
+        var c = cards[i];
+        var ok = (!op.value || c.getAttribute("data-op")===op.value) &&
+                 (!com.value || c.getAttribute("data-com")===com.value) &&
+                 (!tipo.value || c.getAttribute("data-tipo")===tipo.value);
+        c.classList.toggle("hide", !ok);
+        if (ok){ shown++; c.classList.add("in"); }
+      }
+      empty.style.display = shown ? "none" : "block";
+      for (var j=0;j<chips.length;j++) chips[j].classList.toggle("on", chips[j].getAttribute("data-op")===op.value);
+    }
+    op.addEventListener("change", apply); com.addEventListener("change", apply); tipo.addEventListener("change", apply);
+    document.getElementById("f-go").addEventListener("click", function(){ apply(); document.getElementById("propiedades").scrollIntoView({behavior:"smooth"}); });
+    for (var k=0;k<chips.length;k++){
+      chips[k].addEventListener("click", function(){ op.value = this.getAttribute("data-op"); apply(); });
+    }
+  });
+
+  // Formulario de propietarios -> WhatsApp
+  safe(function(){
+    document.getElementById("o-send").addEventListener("click", function(){
+      var g = function(id){ return document.getElementById(id).value.trim(); };
+      var t = "Hola " + BRAND + ", quiero entregarles mi propiedad." +
+        "\nNombre: " + (g("o-name") || "-") +
+        "\nQuiero: " + g("o-op") +
+        "\nTipo: " + g("o-tipo") +
+        "\nComuna: " + g("o-com") +
+        (g("o-msg") ? "\nDetalles: " + g("o-msg") : "");
+      window.open(wa(t), "_blank");
+    });
+  });
+
+  safe(function(){ document.getElementById("yr").textContent = new Date().getFullYear(); });
+
+  // Aparición suave al hacer scroll (con red de seguridad)
+  safe(function(){
+    var els = document.querySelectorAll(".rv");
+    if (!("IntersectionObserver" in window)) return;
+    document.documentElement.classList.add("js");
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold:0.05});
+    for (var i=0;i<els.length;i++) io.observe(els[i]);
+    setTimeout(function(){ for (var i=0;i<els.length;i++) els[i].classList.add("in"); }, 2500);
+  });
+})();
+</script>
+</body>
+</html>
